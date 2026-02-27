@@ -1,0 +1,28 @@
+{
+  "openclaw": {
+    "token": "ec6f275381355af0bb5ce91b4b89a0a89c62288906a964c6",
+    "gatewayUrl": "ws://127.0.0.1:18789",
+    "cliPath": "C:\\Users\\20576\\AppData\\Roaming\\npm\\openclaw.cmd"
+  },
+  "behavior": {
+    "privateChat": true,
+    "groupAtOnly": true,
+    "userWhitelist": [],
+    "groupWhitelist": [],
+    "debounceMs": 500,
+    "groupSessionMode": "user"
+  },
+  "features": {
+    "realtimePush": false,
+    "showThinkingHint": false
+  },
+  "logging": {
+    "enabled": true,
+    "level": "info",
+    "fileLog": true,
+    "consoleLog": true,
+    "logDir": "C:\\Users\\20576\\NapCat\\NapCat.44498.Shell\\versions\\9.9.26-44498\\resources\\app\\napcat\\logs\\plugins\\openclaw",
+    "maxFiles": 10,
+    "maxFileSize": "10MB"
+  }
+}

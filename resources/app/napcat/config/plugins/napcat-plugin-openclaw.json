@@ -1,0 +1,14 @@
+{
+  "openclaw": {
+    "token": "ec6f275381355af0bb5ce91b4b89a0a89c62288906a964c6",
+    "gatewayUrl": "ws://127.0.0.1:18789"
+  },
+  "behavior": {
+    "privateChat": true,
+    "groupAtOnly": true,
+    "userWhitelist": "",
+    "groupWhitelist": "",
+    "debounceMs": 2000,
+    "groupSessionMode": "user"
+  }
+}

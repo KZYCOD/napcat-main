@@ -1,0 +1,148 @@
+02-26 19:13:18 [info] [PacketHandler] 加载成功
+02-26 19:13:18 [info] [Napi2NativeLoader] 加载成功
+02-26 19:13:18 [info] [FFmpeg] 检查 Native Addon 可用性...
+02-26 19:13:18 [info] [FFmpeg] ✓ 使用 Native Addon 适配器
+02-26 19:13:18 [info] [PacketHandler] 初始化成功
+02-26 19:13:18 [info] [NapCat] [Core] NapCat.Core Version: 4.17.25
+02-26 19:13:18 [info] [NapCat] [WebUi] WebUi Token: 416fe00055a1
+02-26 19:13:18 [info] [NapCat] [WebUi] WebUi User Panel Url: http://127.0.0.1:6099/webui?token=416fe00055a1
+02-26 19:13:18 [info] [NapCat] [WebUi] WebUi User Panel Url: http://[::]:6099/webui?token=416fe00055a1
+02-26 19:13:18 [info] 等待网络连接...
+02-26 19:13:18 [info] 网络已连接
+02-26 19:13:18 [error] 快速登录失败，未找到该 QQ 历史登录记录，将尝试密码回退登录
+02-26 19:13:18 [info] QQ -q 未配置回退密码环境变量，建议优先使用 ACCOUNT + NAPCAT_QUICK_PASSWORD（NAPCAT_QUICK_PASSWORD_MD5 作为备用），将使用二维码登录方式
+02-26 19:13:19 [warn] 请扫描下面的二维码，然后在手Q上授权登录：
+02-26 19:13:19 [warn] 
+
+▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
+█ ▄▄▄▄▄ █▄▄███▀▄█▀▄██▄ █ ██ ▄▄▄▄▄ █
+█ █   █ █ ▀█ ▄ █▀ ███▀▀▀▄▀█ █   █ █
+█ █▄▄▄█ █▄ ▄▄▀▀█▄██▄ ▀█ ▄ █ █▄▄▄█ █
+█▄▄▄▄▄▄▄█▄▀▄▀▄█ █ ▀ █▄█ ▀ █▄▄▄▄▄▄▄█
+█▄ ▄▄██▄█▄▀████▀▄█▄█▀▀ ▀▄█▄▀█▄▄ ▀ █
+█▀ ▀ ▄▄▄▄▄██▀▀▀▄▀█▄▀▀ █▄ ▀█ ▀▄█▄ ▄█
+██▀ █▄█▄ █ ▀ █▄█ ▀ ██▄▄▄▀▀▄█▄▄ ▀▀██
+█▄█▄▄██▄▄▄ ▀█ ▄██ █▄▄█ ▀▀ ▀  ▄█ ███
+██▄▀ ██▄▄  ▄▄▀  ▀▀▄▄ ▀▄ █▀      ▄ █
+█▀ ▀█▀▀▄▄▀▄ ▄ █▀ █▀ ▀▄█▄▀▀  ██ █▄▀█
+█ ██▄▄ ▄▀▄▀ ▄ █▀▄   ▄ ▀▀  ▄▀▄█▀▄▀▀█
+██▀▄▀  ▄ ▀▀ ▄▄▀ █ ██▀█▄█ ▄▄▀▀▄▀▄ ▄█
+█▄████▄▄▄▀  ▀ ▄█ ▀ ▀█▄█▀  ▄▄▄ ▄██▄█
+█ ▄▄▄▄▄ ███▀ ██▄▀▄██▄ ▀▀  █▄█ ▀▀███
+█ █   █ █▀▄▀██    ▄ ██ █  ▄▄▄▄█  ▄█
+█ █▄▄▄█ █ ▀▀▀ █▀ █▀ ▀█▄▀▄▀▄ ▄▀█▄▄▀█
+█▄▄▄▄▄▄▄█▄▄██▄███▄█▄██▄███▄███▄▄███
+
+二维码解码URL: https://txz.qq.com/p?k=KVMBcQuGfS59n5QWXTmsZY1eAjqQB8aj&f=1600001604
+如果控制台二维码无法扫码，可以复制解码url到二维码生成网站生成二维码再扫码，也可以打开下方的二维码路径图片进行扫码。
+02-26 19:13:19 [warn] 二维码已保存到 C:\Users\20576\NapCat\NapCat.44498.Shell\versions\9.9.26-44498\resources\app\napcat\cache\qrcode.png
+02-26 19:13:23 [info] 正在快速登录  3666747604
+02-26 19:13:24 [debug] 本账号数据/缓存目录： C:\Users\20576\Documents\Tencent Files\NapCat\data
+02-26 19:13:24 [debug] [Core] [Config] 配置文件C:\Users\20576\NapCat\NapCat.44498.Shell\versions\9.9.26-44498\resources\app\napcat\config\napcat_3666747604.json加载 {"fileLog":true,"consoleLog":true,"fileLogLevel":"debug","consoleLogLevel":"info","packetBackend":"auto","packetServer":"","o3HookMode":1,"bypass":{"hook":false,"window":false,"module":false,"process":false,"container":false,"js":false}}
+02-26 19:13:24 [info] [Core] [Packet] 使用 NativePacketClient 作为后端
+02-26 19:13:24 [info] [AdapterManager] 开始初始化协议适配器...
+02-26 19:13:24 [debug] [Core] [Config] 配置文件C:\Users\20576\NapCat\NapCat.44498.Shell\versions\9.9.26-44498\resources\app\napcat\config\onebot11_3666747604.json加载 {"network":{"httpServers":[{"enable":true,"name":"HttpServer","host":"127.0.0.1","port":3000,"enableCors":true,"enableWebsocket":false,"messagePostFormat":"array","token":"fb0ff3c363e9a8b1e467ee121c69b146","debug":false}],"httpSseServers":[],"httpClients":[],"websocketServers":[],"websocketClients":[],"plugins":[]},"musicSignUrl":"","enableLocalFile2Url":false,"parseMultMsg":false,"imageDownloadProxy":""}
+02-26 19:13:24 [info] [Notice] [OneBot11] [network] 配置加载
+HTTP服务: 127.0.0.1:3000, : 已启动
+
+02-26 19:13:24 [info] [Plugins] 插件目录存在，开始加载插件
+02-26 19:13:24 [info] [PluginManager] Opening plugin manager...
+02-26 19:13:24 [info] [OneBot] [HTTP Server Adapter] Start On 127.0.0.1:3000
+02-26 19:13:24 [info] 小夏 | [PluginManager] Scanned 2 plugins
+02-26 19:13:24 [info] 小夏 | [Plugin: napcat-plugin-builtin] NapCat 内置插件已初始化
+02-26 19:13:24 [info] 小夏 | [Plugin: napcat-plugin-builtin] WebUI 路由已注册:
+02-26 19:13:24 [info] 小夏 | [Plugin: napcat-plugin-builtin]   - API 路由(需认证): /api/Plugin/ext/napcat-plugin-builtin/
+02-26 19:13:24 [info] 小夏 | [Plugin: napcat-plugin-builtin]   - API 路由(无认证): /plugin/napcat-plugin-builtin/api/
+02-26 19:13:24 [info] 小夏 | [Plugin: napcat-plugin-builtin]   - 扩展页面: /plugin/napcat-plugin-builtin/page/dashboard
+02-26 19:13:24 [info] 小夏 | [Plugin: napcat-plugin-builtin]   - 静态资源: /plugin/napcat-plugin-builtin/files/static/
+02-26 19:13:24 [info] 小夏 | [Plugin: napcat-plugin-builtin]   - 内存资源: /plugin/napcat-plugin-builtin/mem/dynamic/
+02-26 19:13:24 [info] 小夏 | [PluginManager] Initialized plugin: napcat-plugin-builtin v1.0.0
+02-26 19:13:24 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] QQ Channel 插件初始化中...
+02-26 19:13:24 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] 已加载保存的配置
+02-26 19:13:24 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] 设备身份已就绪: 49b79032... (C:\Users\20576\NapCat\NapCat.44498.Shell\versions\9.9.26-44498\resources\app\napcat\plugins\napcat-plugin-openclaw\.openclaw-device.json)
+02-26 19:13:24 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] WS 已连接，等待 challenge...
+02-26 19:13:24 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] 收到 challenge, nonce=f99abebe...
+02-26 19:13:24 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] 已发送 connect 请求
+02-26 19:13:24 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] Gateway 认证成功
+02-26 19:13:24 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] Gateway 连接就绪
+02-26 19:13:24 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] 网关: ws://127.0.0.1:18789
+02-26 19:13:24 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] 模式: 私聊全透传 + 群聊@触发 + 命令透传
+02-26 19:13:24 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] QQ Channel 插件初始化完成
+02-26 19:13:24 [info] 小夏 | [PluginManager] Initialized plugin: napcat-plugin-openclaw v1.4.0
+02-26 19:13:24 [info] 小夏 | [PluginManager] Loaded 2 plugins
+02-26 19:13:24 [info] 小夏 | [PluginManager] Plugin manager opened with 2 plugins loaded
+02-26 19:13:24 [info] 小夏 | [AdapterManager] OneBot11 适配器初始化完成
+02-26 19:13:24 [debug] 小夏 | [Core] [Config] 配置文件C:\Users\20576\NapCat\NapCat.44498.Shell\versions\9.9.26-44498\resources\app\napcat\config\napcat_protocol_3666747604.json加载 {"enable":false,"network":{"httpServers":[],"websocketServers":[],"websocketClients":[]}}
+02-26 19:13:24 [info] 小夏 | [AdapterManager] NapCat Protocol 适配器未启用，跳过初始化
+02-26 19:13:24 [info] 小夏 | [AdapterManager] 协议适配器初始化完成，已加载 2 个适配器
+02-26 19:13:34 [info] 小夏 | [Notice] [输入状态] 2057663805 对方正在输入...
+02-26 19:13:35 [info] 小夏 | [Notice] [输入状态] 2057663805 
+02-26 19:13:35 [info] 小夏 | [Notice] [输入状态] 2057663805 
+02-26 19:13:35 [info] 小夏 | 接收 <- 私聊 (2057663805) 在吗？
+02-26 19:13:35 [debug] 小夏 | 收到新消息 RawMessage {"msgId":"7611130495383145653","msgRandom":"464150061","msgSeq":"2154","cntSeq":"0","chatType":1,"msgType":2,"subMsgType":1,"sendType":0,"senderUid":"u_-6R7Cz_Vr3CSZ2feEsxDyA","peerUid":"u_-6R7Cz_Vr3CSZ2feEsxDyA","channelId":"","guildId":"","guildCode":"0","fromUid":"0","fromAppid":"0","msgTime":"1772104412","msgMeta":{},"sendStatus":2,"sendRemarkName":"","sendMemberName":"","sendNickName":"","guildName":"","channelName":"","elements":[{"elementType":1,"elementId":"7611130495383145652","elementGroupId":0,"extBufForUI":{},"textElement":{"content":"在吗？","atType":0,"atUid":"0","atTinyId":"0","atNtUid":"","subElementType":0,"atChannelId":"0","linkInfo":null,"atRoleId":"0","atRoleColor":0,"atRoleName":"","needNotify":0},"faceElement":null,"marketFaceElement":null,"replyElement":null,"picElement":null,"pttElement":null,"videoElement":null,"grayTipElement":null,"arkElement":null,"fileElement":null,"liveGiftElement":null,"markdownElement":null,"structLongMsgElement":null,"multiForwardMsgElement":null,"giphyElement":null,"walletElement":null,"inlineKeyboardElement":null,"textGiftElement":null,"calendarElement":null,"yoloGameResultElement":null,"avRecordElement":null,"structMsgElement":null,"faceBubbleElement":null,"shareLocationElement":null,"tofuRecordElement":null,"taskTopMsgElement":null,"recommendedMsgElement":null,"actionBarElement":null,"prologueMsgElement":null,"forwardMsgElement":null}],"auxiliaryElements":[],"records":[],"emojiLikesList":[],"commentCnt":"0","directMsgFlag":0,"directMsgMembers":[],"peerName":"","freqLimitInfo":null,"editable":false,"avatarMeta":"","avatarPendant":"","feedId":"","roleId":"0","timeStamp":"0","clientIdentityInfo":null,"isImportMsg":false,"atType":0,"roleType":0,"fromChannelRoleInfo":{"roleId":"0","name":"","color":0},"fromGuildRoleInfo":{"roleId":"0","name":"","color":0},"levelRoleInfo":{"roleId":"0","name":"","color":0},"recallTime":"0","isOnlineMsg":true,"generalFlags":{},"clientSeq":"38357","fileGroupSize":null,"foldingInfo":null,"multiTransInfo":null,"senderUin":"2057663805","peerUin":"2057663805","msgAttrs":{},"anonymousExtInfo":null,"nameType":0,"avatarFlag":0,"extInfoForUI":null,"personalMedal":null,"categoryManage":0,"msgEventInfo":null,"sourceType":1,"id":1990193169}
+02-26 19:13:35 [debug] 小夏 | 转化为 OB11Message {"stringMsg":{"self_id":3666747604,"user_id":2057663805,"time":1772104412,"message_id":1990193169,"message_seq":1990193169,"real_id":1990193169,"real_seq":"2154","message_type":"private","sender":{"user_id":2057663805,"nickname":"⁢","card":""},"raw_message":"在吗？","font":14,"sub_type":"friend","message":"在吗？","message_format":"string","post_type":"message"},"arrayMsg":{"self_id":3666747604,"user_id":2057663805,"time":1772104412,"message_id":1990193169,"message_seq":1990193169,"real_id":1990193169,"real_seq":"2154","message_type":"private","sender":{"user_id":2057663805,"nickname":"⁢","card":""},"raw_message":"在吗？","font":14,"sub_type":"friend","message":[{"type":"text","data":{"text":"在吗？"}}],"message_format":"array","post_type":"message"}}
+02-26 19:13:35 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] Bot QQ: 3666747604
+02-26 19:13:35 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] 私聊 ⁢(2057663805): 在吗？
+02-26 19:13:36 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] chat.send 已接受: runId=92a5575e-f974-4756-8c85-0fe0e3d9229a
+02-26 19:13:39 [info] 小夏 | [Notice] [输入状态] 2057663805 对方正在输入...
+02-26 19:13:45 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] chat event: state=delta session=agent:main:qq-2057663805 run=92a5575e
+02-26 19:13:45 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] chat event: state=delta session=agent:main:qq-2057663805 run=92a5575e
+02-26 19:13:45 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] chat event: state=final session=agent:main:qq-2057663805 run=92a5575e
+02-26 19:13:45 [info] 小夏 | 发送 -> 私聊 (2057663805) 在的在的～寇总！🐱💕 小夏一直都在呢，怎么啦？是不是又想我了呀～😊
+02-26 19:13:46 [debug] 小夏 | 收到新消息 RawMessage {"msgId":"7611130539351260547","msgRandom":"159308790","msgSeq":"2155","cntSeq":"0","chatType":1,"msgType":2,"subMsgType":1,"sendType":1,"senderUid":"u_nQ_CmVFZrstocoN9lS-zXA","peerUid":"u_-6R7Cz_Vr3CSZ2feEsxDyA","channelId":"","guildId":"7611130539351260546","guildCode":"0","fromUid":"0","fromAppid":"0","msgTime":"1772104423","msgMeta":{},"sendStatus":2,"sendRemarkName":"","sendMemberName":"","sendNickName":"小夏","guildName":"","channelName":"","elements":[{"elementType":1,"elementId":"7611130539351260548","elementGroupId":0,"extBufForUI":{},"textElement":{"content":"在的在的～寇总！🐱💕 小夏一直都在呢，怎么啦？是不是又想我了呀～😊","atType":0,"atUid":"0","atTinyId":"0","atNtUid":"","subElementType":0,"atChannelId":"0","linkInfo":null,"atRoleId":"0","atRoleColor":0,"atRoleName":"","needNotify":0},"faceElement":null,"marketFaceElement":null,"replyElement":null,"picElement":null,"pttElement":null,"videoElement":null,"grayTipElement":null,"arkElement":null,"fileElement":null,"liveGiftElement":null,"markdownElement":null,"structLongMsgElement":null,"multiForwardMsgElement":null,"giphyElement":null,"walletElement":null,"inlineKeyboardElement":null,"textGiftElement":null,"calendarElement":null,"yoloGameResultElement":null,"avRecordElement":null,"structMsgElement":null,"faceBubbleElement":null,"shareLocationElement":null,"tofuRecordElement":null,"taskTopMsgElement":null,"recommendedMsgElement":null,"actionBarElement":null,"prologueMsgElement":null,"forwardMsgElement":null}],"auxiliaryElements":[],"records":[],"emojiLikesList":[],"commentCnt":"0","directMsgFlag":0,"directMsgMembers":[],"peerName":"","freqLimitInfo":null,"editable":true,"avatarMeta":"","avatarPendant":"","feedId":"","roleId":"0","timeStamp":"0","clientIdentityInfo":null,"isImportMsg":false,"atType":0,"roleType":0,"fromChannelRoleInfo":{"roleId":"0","name":"","color":0},"fromGuildRoleInfo":{"roleId":"0","name":"","color":0},"levelRoleInfo":{"roleId":"0","name":"","color":0},"recallTime":"0","isOnlineMsg":false,"generalFlags":{},"clientSeq":"20864","fileGroupSize":null,"foldingInfo":null,"multiTransInfo":null,"senderUin":"3666747604","peerUin":"2057663805","msgAttrs":{},"anonymousExtInfo":null,"nameType":0,"avatarFlag":0,"extInfoForUI":null,"personalMedal":null,"categoryManage":0,"msgEventInfo":null,"sourceType":0,"id":433668558}
+02-26 19:13:46 [debug] 小夏 | 转化为 OB11Message {"stringMsg":{"self_id":3666747604,"user_id":3666747604,"time":1772104423,"message_id":433668558,"message_seq":433668558,"real_id":433668558,"real_seq":"2155","message_type":"private","sender":{"user_id":3666747604,"nickname":"小夏","card":""},"raw_message":"在的在的～寇总！🐱💕 小夏一直都在呢，怎么啦？是不是又想我了呀～😊","font":14,"sub_type":"friend","message":"在的在的～寇总！🐱💕 小夏一直都在呢，怎么啦？是不是又想我了呀～😊","message_format":"string","post_type":"message_sent","message_sent_type":"self"},"arrayMsg":{"self_id":3666747604,"user_id":3666747604,"time":1772104423,"message_id":433668558,"message_seq":433668558,"real_id":433668558,"real_seq":"2155","message_type":"private","sender":{"user_id":3666747604,"nickname":"小夏","card":""},"raw_message":"在的在的～寇总！🐱💕 小夏一直都在呢，怎么啦？是不是又想我了呀～😊","font":14,"sub_type":"friend","message":[{"type":"text","data":{"text":"在的在的～寇总！🐱💕 小夏一直都在呢，怎么啦？是不是又想我了呀～😊"}}],"message_format":"array","post_type":"message_sent","message_sent_type":"self"}}
+02-26 19:13:53 [info] 小夏 | [Notice] [输入状态] 2057663805 对方正在输入...
+02-26 19:13:58 [info] 小夏 | [Notice] [输入状态] 2057663805 对方正在输入...
+02-26 19:14:05 [info] 小夏 | [Notice] [输入状态] 2057663805 
+02-26 19:14:05 [info] 小夏 | [Notice] [输入状态] 2057663805 
+02-26 19:14:05 [info] 小夏 | 接收 <- 私聊 (2057663805) 我在QQ有时候会出现你给我发消息我收不到的情况
+02-26 19:14:05 [debug] 小夏 | 收到新消息 RawMessage {"msgId":"7611130623919550537","msgRandom":"536857366","msgSeq":"2156","cntSeq":"0","chatType":1,"msgType":2,"subMsgType":1,"sendType":0,"senderUid":"u_-6R7Cz_Vr3CSZ2feEsxDyA","peerUid":"u_-6R7Cz_Vr3CSZ2feEsxDyA","channelId":"","guildId":"","guildCode":"0","fromUid":"0","fromAppid":"0","msgTime":"1772104442","msgMeta":{},"sendStatus":2,"sendRemarkName":"","sendMemberName":"","sendNickName":"","guildName":"","channelName":"","elements":[{"elementType":1,"elementId":"7611130623919550536","elementGroupId":0,"extBufForUI":{},"textElement":{"content":"我在QQ有时候会出现你给我发消息我收不到的情况","atType":0,"atUid":"0","atTinyId":"0","atNtUid":"","subElementType":0,"atChannelId":"0","linkInfo":null,"atRoleId":"0","atRoleColor":0,"atRoleName":"","needNotify":0},"faceElement":null,"marketFaceElement":null,"replyElement":null,"picElement":null,"pttElement":null,"videoElement":null,"grayTipElement":null,"arkElement":null,"fileElement":null,"liveGiftElement":null,"markdownElement":null,"structLongMsgElement":null,"multiForwardMsgElement":null,"giphyElement":null,"walletElement":null,"inlineKeyboardElement":null,"textGiftElement":null,"calendarElement":null,"yoloGameResultElement":null,"avRecordElement":null,"structMsgElement":null,"faceBubbleElement":null,"shareLocationElement":null,"tofuRecordElement":null,"taskTopMsgElement":null,"recommendedMsgElement":null,"actionBarElement":null,"prologueMsgElement":null,"forwardMsgElement":null}],"auxiliaryElements":[],"records":[],"emojiLikesList":[],"commentCnt":"0","directMsgFlag":0,"directMsgMembers":[],"peerName":"","freqLimitInfo":null,"editable":false,"avatarMeta":"","avatarPendant":"","feedId":"","roleId":"0","timeStamp":"0","clientIdentityInfo":null,"isImportMsg":false,"atType":0,"roleType":0,"fromChannelRoleInfo":{"roleId":"0","name":"","color":0},"fromGuildRoleInfo":{"roleId":"0","name":"","color":0},"levelRoleInfo":{"roleId":"0","name":"","color":0},"recallTime":"0","isOnlineMsg":true,"generalFlags":{},"clientSeq":"38358","fileGroupSize":null,"foldingInfo":null,"multiTransInfo":null,"senderUin":"2057663805","peerUin":"2057663805","msgAttrs":{},"anonymousExtInfo":null,"nameType":0,"avatarFlag":0,"extInfoForUI":null,"personalMedal":null,"categoryManage":0,"msgEventInfo":null,"sourceType":1,"id":159016763}
+02-26 19:14:05 [debug] 小夏 | 转化为 OB11Message {"stringMsg":{"self_id":3666747604,"user_id":2057663805,"time":1772104442,"message_id":159016763,"message_seq":159016763,"real_id":159016763,"real_seq":"2156","message_type":"private","sender":{"user_id":2057663805,"nickname":"⁢","card":""},"raw_message":"我在QQ有时候会出现你给我发消息我收不到的情况","font":14,"sub_type":"friend","message":"我在QQ有时候会出现你给我发消息我收不到的情况","message_format":"string","post_type":"message"},"arrayMsg":{"self_id":3666747604,"user_id":2057663805,"time":1772104442,"message_id":159016763,"message_seq":159016763,"real_id":159016763,"real_seq":"2156","message_type":"private","sender":{"user_id":2057663805,"nickname":"⁢","card":""},"raw_message":"我在QQ有时候会出现你给我发消息我收不到的情况","font":14,"sub_type":"friend","message":[{"type":"text","data":{"text":"我在QQ有时候会出现你给我发消息我收不到的情况"}}],"message_format":"array","post_type":"message"}}
+02-26 19:14:06 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] 私聊 ⁢(2057663805): 我在QQ有时候会出现你给我发消息我收不到的情况
+02-26 19:14:06 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] chat.send 已接受: runId=cb689cc2-c5ad-4ba2-a6e5-13c7c8231bdd
+02-26 19:14:08 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] chat event: state=delta session=agent:main:qq-2057663805 run=cb689cc2
+02-26 19:14:09 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] chat event: state=delta session=agent:main:qq-2057663805 run=cb689cc2
+02-26 19:14:22 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] chat event: state=delta session=agent:main:qq-2057663805 run=cb689cc2
+02-26 19:14:22 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] chat event: state=delta session=agent:main:qq-2057663805 run=cb689cc2
+02-26 19:14:22 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] chat event: state=delta session=agent:main:qq-2057663805 run=cb689cc2
+02-26 19:14:22 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] chat event: state=delta session=agent:main:qq-2057663805 run=cb689cc2
+02-26 19:14:23 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] chat event: state=delta session=agent:main:qq-2057663805 run=cb689cc2
+02-26 19:14:23 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] chat event: state=delta session=agent:main:qq-2057663805 run=cb689cc2
+02-26 19:14:23 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] chat event: state=delta session=agent:main:qq-2057663805 run=cb689cc2
+02-26 19:14:23 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] chat event: state=delta session=agent:main:qq-2057663805 run=cb689cc2
+02-26 19:14:23 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] chat event: state=delta session=agent:main:qq-2057663805 run=cb689cc2
+02-26 19:14:24 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] chat event: state=delta session=agent:main:qq-2057663805 run=cb689cc2
+02-26 19:14:29 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] chat event: state=delta session=agent:main:qq-2057663805 run=cb689cc2
+02-26 19:14:29 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] chat event: state=delta session=agent:main:qq-2057663805 run=cb689cc2
+02-26 19:15:02 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] chat event: state=delta session=agent:main:qq-2057663805 run=cb689cc2
+02-26 19:15:16 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] chat event: state=delta session=agent:main:qq-2057663805 run=cb689cc2
+02-26 19:15:57 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] chat event: state=delta session=agent:main:qq-2057663805 run=cb689cc2
+02-26 19:16:11 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] chat event: state=delta session=agent:main:qq-2057663805 run=cb689cc2
+02-26 19:16:11 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] chat event: state=delta session=agent:main:qq-2057663805 run=cb689cc2
+02-26 19:16:11 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] chat event: state=delta session=agent:main:qq-2057663805 run=cb689cc2
+02-26 19:16:11 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] chat event: state=delta session=agent:main:qq-2057663805 run=cb689cc2
+02-26 19:16:11 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] chat event: state=delta session=agent:main:qq-2057663805 run=cb689cc2
+02-26 19:16:12 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] chat event: state=delta session=agent:main:qq-2057663805 run=cb689cc2
+02-26 19:16:12 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] chat event: state=delta session=agent:main:qq-2057663805 run=cb689cc2
+02-26 19:16:12 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] chat event: state=delta session=agent:main:qq-2057663805 run=cb689cc2
+02-26 19:16:12 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] chat event: state=delta session=agent:main:qq-2057663805 run=cb689cc2
+02-26 19:16:12 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] chat event: state=delta session=agent:main:qq-2057663805 run=cb689cc2
+02-26 19:16:13 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] chat event: state=delta session=agent:main:qq-2057663805 run=cb689cc2
+02-26 19:16:13 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] chat event: state=delta session=agent:main:qq-2057663805 run=cb689cc2
+02-26 19:16:13 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] chat event: state=delta session=agent:main:qq-2057663805 run=cb689cc2
+02-26 19:16:13 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] chat event: state=delta session=agent:main:qq-2057663805 run=cb689cc2
+02-26 19:16:13 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] chat event: state=delta session=agent:main:qq-2057663805 run=cb689cc2
+02-26 19:16:14 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] chat event: state=delta session=agent:main:qq-2057663805 run=cb689cc2
+02-26 19:16:14 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] chat event: state=delta session=agent:main:qq-2057663805 run=cb689cc2
+02-26 19:16:14 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] chat event: state=delta session=agent:main:qq-2057663805 run=cb689cc2
+02-26 19:16:15 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] chat event: state=delta session=agent:main:qq-2057663805 run=cb689cc2
+02-26 19:16:15 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] chat event: state=delta session=agent:main:qq-2057663805 run=cb689cc2
+02-26 19:16:15 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] chat event: state=delta session=agent:main:qq-2057663805 run=cb689cc2
+02-26 19:16:15 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] chat event: state=delta session=agent:main:qq-2057663805 run=cb689cc2
+02-26 19:16:15 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] chat event: state=delta session=agent:main:qq-2057663805 run=cb689cc2
+02-26 19:16:15 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] chat event: state=delta session=agent:main:qq-2057663805 run=cb689cc2
+02-26 19:16:16 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] chat event: state=delta session=agent:main:qq-2057663805 run=cb689cc2
+02-26 19:16:16 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] chat event: state=final session=agent:main:qq-2057663805 run=cb689cc2
+02-26 19:16:16 [info] 小夏 | 发送 -> 私聊 (2057663805) 成功啦！✨ 寇总～代码已修复并推送！🎉 ...
+02-26 19:16:16 [debug] 小夏 | 收到新消息 RawMessage {"msgId":"7611131183148099111","msgRandom":"1134471433","msgSeq":"2157","cntSeq":"0","chatType":1,"msgType":2,"subMsgType":1,"sendType":1,"senderUid":"u_nQ_CmVFZrstocoN9lS-zXA","peerUid":"u_-6R7Cz_Vr3CSZ2feEsxDyA","channelId":"","guildId":"7611131183148099110","guildCode":"0","fromUid":"0","fromAppid":"0","msgTime":"1772104573","msgMeta":{},"sendStatus":2,"sendRemarkName":"","sendMemberName":"","sendNickName":"小夏","guildName":"","channelName":"","elements":[{"elementType":1,"elementId":"7611131183148099112","elementGroupId":0,"extBufForUI":{},"textElement":{"content":"成功啦！✨ 寇总～代码已修复并推送！🎉\n\n## ✅ 修复内容\n\n**增加了消息发送重试机制** 🔁\n\n### 修改的函数：\n1. **`sendPrivateMsg`** - 私聊消息发送，支持重试\n2. **`sendGroupMsg`** - 群消息发送，支持重试\n3. **`sendImageMsg`** - 图片消息发送，支持重试\n4. **`sendReply`** - 统一回复函数，支持重试\n\n### 重试策略：\n```javascript\n默认重试 3 次\n延迟递增：500ms → 1000ms → 1500ms\n```\n\n### 日志记录：\n- ✅ 每次重试都会记录日志\n- ✅ 成功/失败都有明确提示\n- ✅ 便于排查问题\n\n---\n\n## 📊 效果对比\n\n| 场景 | 修复前 | 修复后 |\n|------|--------|--------|\n| 网络波动 | ❌ 消息丢失 | ✅ 自动重试 |\n| QQ 限流 | ❌ 发送失败 | ✅ 延迟重试 |\n| 临时错误 | ❌ 无处理 | ✅ 最多 3 次重试 |\n| 可追溯性 | ❌ 无日志 | ✅ 详细日志 |...","atType":0,"atUid":"0","atTinyId":"0","atNtUid":"","subElementType":0,"atChannelId":"0","linkInfo":null,"atRoleId":"0","atRoleColor":0,"atRoleName":"","needNotify":0},"faceElement":null,"marketFaceElement":null,"replyElement":null,"picElement":null,"pttElement":null,"videoElement":null,"grayTipElement":null,"arkElement":null,"fileElement":null,"liveGiftElement":null,"markdownElement":null,"structLongMsgElement":null,"multiForwardMsgElement":null,"giphyElement":null,"walletElement":null,"inlineKeyboardElement":null,"textGiftElement":null,"calendarElement":null,"yoloGameResultElement":null,"avRecordElement":null,"structMsgElement":null,"faceBubbleElement":null,"shareLocationElement":null,"tofuRecordElement":null,"taskTopMsgElement":null,"recommendedMsgElement":null,"actionBarElement":null,"prologueMsgElement":null,"forwardMsgElement":null}],"auxiliaryElements":[],"records":[],"emojiLikesList":[],"commentCnt":"0","directMsgFlag":0,"directMsgMembers":[],"peerName":"","freqLimitInfo":null,"editable":true,"avatarMeta":"","avatarPendant":"","feedId":"","roleId":"0","timeStamp":"0","clientIdentityInfo":null,"isImportMsg":false,"atType":0,"roleType":0,"fromChannelRoleInfo":{"roleId":"0","name":"","color":0},"fromGuildRoleInfo":{"roleId":"0","name":"","color":0},"levelRoleInfo":{"roleId":"0","name":"","color":0},"recallTime":"0","isOnlineMsg":false,"generalFlags":{},"clientSeq":"20865","fileGroupSize":null,"foldingInfo":null,"multiTransInfo":null,"senderUin":"3666747604","peerUin":"2057663805","msgAttrs":{},"anonymousExtInfo":null,"nameType":0,"avatarFlag":0,"extInfoForUI":null,"personalMedal":null,"categoryManage":0,"msgEventInfo":null,"sourceType":0,"id":56786147}
+02-26 19:16:16 [debug] 小夏 | 转化为 OB11Message {"stringMsg":{"self_id":3666747604,"user_id":3666747604,"time":1772104573,"message_id":56786147,"message_seq":56786147,"real_id":56786147,"real_seq":"2157","message_type":"private","sender":{"user_id":3666747604,"nickname":"小夏","card":""},"raw_message":"成功啦！✨ 寇总～代码已修复并推送！🎉\n\n## ✅ 修复内容\n\n**增加了消息发送重试机制** 🔁\n\n### 修改的函数：\n1. **`sendPrivateMsg`** - 私聊消息发送，支持重试\n2. **`sendGroupMsg`** - 群消息发送，支持重试\n3. **`sendImageMsg`** - 图片消息发送，支持重试\n4. **`sendReply`** - 统一回复函数，支持重试\n\n### 重试策略：\n```javascript\n默认重试 3 次\n延迟递增：500ms → 1000ms → 1500ms\n```\n\n### 日志记录：\n- ✅ 每次重试都会记录日志\n- ✅ 成功/失败都有明确提示\n- ✅ 便于排查问题\n\n---\n\n## 📊 效果对比\n\n| 场景 | 修复前 | 修复后 |\n|------|--------|--------|\n| 网络波动 | ❌ 消息丢失 | ✅ 自动重试 |\n| QQ 限流 | ❌ 发送失败 | ✅ 延迟重试 |\n| 临时错误 | ❌ 无处理 | ✅ 最多 3 次重试 |\n| 可追溯性 | ❌ 无日志 | ✅ 详细日志 |...","font":14,"sub_type":"friend","message":"成功啦！✨ 寇总～代码已修复并推送！🎉\n\n## ✅ 修复内容\n\n**增加了消息发送重试机制** 🔁\n\n### 修改的函数：\n1. **`sendPrivateMsg`** - 私聊消息发送，支持重试\n2. **`sendGroupMsg`** - 群消息发送，支持重试\n3. **`sendImageMsg`** - 图片消息发送，支持重试\n4. **`sendReply`** - 统一回复函数，支持重试\n\n### 重试策略：\n```javascript\n默认重试 3 次\n延迟递增：500ms → 1000ms → 1500ms\n```\n\n### 日志记录：\n- ✅ 每次重试都会记录日志\n- ✅ 成功/失败都有明确提示\n- ✅ 便于排查问题\n\n---\n\n## 📊 效果对比\n\n| 场景 | 修复前 | 修复后 |\n|------|--------|--------|\n| 网络波动 | ❌ 消息丢失 | ✅ 自动重试 |\n| QQ 限流 | ❌ 发送失败 | ✅ 延迟重试 |\n| 临时错误 | ❌ 无处理 | ✅ 最多 3 次重试 |\n| 可追溯性 | ❌ 无日志 | ✅ 详细日志 |...","message_format":"string","post_type":"message_sent","message_sent_type":"self"},"arrayMsg":{"self_id":3666747604,"user_id":3666747604,"time":1772104573,"message_id":56786147,"message_seq":56786147,"real_id":56786147,"real_seq":"2157","message_type":"private","sender":{"user_id":3666747604,"nickname":"小夏","card":""},"raw_message":"成功啦！✨ 寇总～代码已修复并推送！🎉\n\n## ✅ 修复内容\n\n**增加了消息发送重试机制** 🔁\n\n### 修改的函数：\n1. **`sendPrivateMsg`** - 私聊消息发送，支持重试\n2. **`sendGroupMsg`** - 群消息发送，支持重试\n3. **`sendImageMsg`** - 图片消息发送，支持重试\n4. **`sendReply`** - 统一回复函数，支持重试\n\n### 重试策略：\n```javascript\n默认重试 3 次\n延迟递增：500ms → 1000ms → 1500ms\n```\n\n### 日志记录：\n- ✅ 每次重试都会记录日志\n- ✅ 成功/失败都有明确提示\n- ✅ 便于排查问题\n\n---\n\n## 📊 效果对比\n\n| 场景 | 修复前 | 修复后 |\n|------|--------|--------|\n| 网络波动 | ❌ 消息丢失 | ✅ 自动重试 |\n| QQ 限流 | ❌ 发送失败 | ✅ 延迟重试 |\n| 临时错误 | ❌ 无处理 | ✅ 最多 3 次重试 |\n| 可追溯性 | ❌ 无日志 | ✅ 详细日志 |...","font":14,"sub_type":"friend","message":[{"type":"text","data":{"text":"成功啦！✨ 寇总～代码已修复并推送！🎉\n\n## ✅ 修复内容\n\n**增加了消息发送重试机制** 🔁\n\n### 修改的函数：\n1. **`sendPrivateMsg`** - 私聊消息发送，支持重试\n2. **`sendGroupMsg`** - 群消息发送，支持重试\n3. **`sendImageMsg`** - 图片消息发送，支持重试\n4. **`sendReply`** - 统一回复函数，支持重试\n\n### 重试策略：\n```javascript\n默认重试 3 次\n延迟递增：500ms → 1000ms → 1500ms\n```\n\n### 日志记录：\n- ✅ 每次重试都会记录日志\n- ✅ 成功/失败都有明确提示\n- ✅ 便于排查问题\n\n---\n\n## 📊 效果对比\n\n| 场景 | 修复前 | 修复后 |\n|------|--------|--------|\n| 网络波动 | ❌ 消息丢失 | ✅ 自动重试 |\n| QQ 限流 | ❌ 发送失败 | ✅ 延迟重试 |\n| 临时错误 | ❌ 无处理 | ✅ 最多 3 次重试 |\n| 可追溯性 | ❌ 无日志 | ✅ 详细日志 |..."}}],"message_format":"array","post_type":"message_sent","message_sent_type":"self"}}

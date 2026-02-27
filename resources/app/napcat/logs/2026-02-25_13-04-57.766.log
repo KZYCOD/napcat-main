@@ -1,0 +1,10 @@
+02-25 13:04:57 [info] [PacketHandler] 加载成功
+02-25 13:04:57 [info] [Napi2NativeLoader] 加载成功
+02-25 13:04:57 [info] [FFmpeg] 检查 Native Addon 可用性...
+02-25 13:04:57 [info] [FFmpeg] ✓ 使用 Native Addon 适配器
+02-25 13:04:57 [info] [PacketHandler] 初始化成功
+02-25 13:04:57 [info] [NapCat] [Core] NapCat.Core Version: 4.17.25
+02-25 13:04:57 [info] [NapCat] [WebUi] WebUi Token: 416fe00055a1
+02-25 13:04:57 [info] [NapCat] [WebUi] WebUi User Panel Url: http://127.0.0.1:6099/webui?token=416fe00055a1
+02-25 13:04:57 [info] [NapCat] [WebUi] WebUi User Panel Url: http://[::]:6099/webui?token=416fe00055a1
+02-25 13:04:57 [info] 等待网络连接...

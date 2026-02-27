@@ -1,0 +1,91 @@
+02-26 19:36:44 [info] [PacketHandler] 加载成功
+02-26 19:36:44 [info] [Napi2NativeLoader] 加载成功
+02-26 19:36:44 [info] [FFmpeg] 检查 Native Addon 可用性...
+02-26 19:36:44 [info] [FFmpeg] ✓ 使用 Native Addon 适配器
+02-26 19:36:44 [info] [PacketHandler] 初始化成功
+02-26 19:36:44 [info] [NapCat] [Core] NapCat.Core Version: 4.17.25
+02-26 19:36:44 [info] [NapCat] [WebUi] WebUi Token: 416fe00055a1
+02-26 19:36:44 [info] [NapCat] [WebUi] WebUi User Panel Url: http://127.0.0.1:6099/webui?token=416fe00055a1
+02-26 19:36:44 [info] [NapCat] [WebUi] WebUi User Panel Url: http://[::]:6099/webui?token=416fe00055a1
+02-26 19:36:44 [info] 等待网络连接...
+02-26 19:36:45 [info] 网络已连接
+02-26 19:36:45 [error] 快速登录失败，未找到该 QQ 历史登录记录，将尝试密码回退登录
+02-26 19:36:45 [info] QQ -q 未配置回退密码环境变量，建议优先使用 ACCOUNT + NAPCAT_QUICK_PASSWORD（NAPCAT_QUICK_PASSWORD_MD5 作为备用），将使用二维码登录方式
+02-26 19:36:45 [warn] 请扫描下面的二维码，然后在手Q上授权登录：
+02-26 19:36:45 [warn] 
+
+▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
+█ ▄▄▄▄▄ █▀ █▀▀▀ ▀▀█▀▄▄▄ ▄██ ▄▄▄▄▄ █
+█ █   █ █▀ ▄ █▀█ ▀▀▄▀▀ ▀ ▀█ █   █ █
+█ █▄▄▄█ █▀█ █▄█▄▀▀▄▄▄ ▀██▀█ █▄▄▄█ █
+█▄▄▄▄▄▄▄█▄█▄█ █▄▀ █ █ ▀▄█ █▄▄▄▄▄▄▄█
+█  ▄ ▄█▄▄▄ ▄█▄▄▀█▄▀█▀▀█ ▀▀▄▀▄█▄▀ ▀█
+█▀ ▄ █ ▄▄  ▀ ▄██▄▀▄ ▀█▀██ ▀▀▄ ▄▀▄██
+██▀▄ ▄█▄█▄ ▀▄▀▄▀▄▀▀▀▀ ▀▄▀▀▄▀ ▄▄█▀▀█
+███▀▀  ▄ ▄█ █▀██▄▀█ ▀▄▀██▀  ▀██▀▄██
+██▄  ▀▀▄ ▀▀██▄▄▀▄█▄██▀▀  ▀▄▀█▄▀█ ▀█
+██ ▄▀ █▄▄▀▀█ ▄██ █▄ █▀▀▄██ ▄▀█▄▀▄██
+█ ██▄ █▄▀▄█ ▄▀▄▀█ █▀▀ █▀ ▀█▀█▄▀█ ▀█
+█ █  ▀▀▄▄██▄█▀█▀▄▄██▀  █▀▀  ▄  ▀▄██
+█▄█▄██▄▄▄ ▄ █▄▄▀  ▄█ ▀▀ ▄ ▄▄▄  ▀█ █
+█ ▄▄▄▄▄ █▄ █ ▄▄▄ ▄█▀▀▀▀▀  █▄█ ▀ ▄██
+█ █   █ █ █▀▄ ▄▀▄▄▄▀▀▄█▄▀▄ ▄  ▄█▄██
+█ █▄▄▄█ █ █ █▄██ ▄▄▄█▀▀▄ █▄▄ ▀▀ ▄██
+█▄▄▄▄▄▄▄█▄▄███▄█▄█▄███▄▄█▄██▄▄▄█▄██
+
+二维码解码URL: https://txz.qq.com/p?k=900OvHzbv8snD6otCrexplZHrEtca1Sx&f=1600001604
+如果控制台二维码无法扫码，可以复制解码url到二维码生成网站生成二维码再扫码，也可以打开下方的二维码路径图片进行扫码。
+02-26 19:36:45 [warn] 二维码已保存到 C:\Users\20576\NapCat\NapCat.44498.Shell\versions\9.9.26-44498\resources\app\napcat\cache\qrcode.png
+02-26 19:36:51 [info] 正在快速登录  3666747604
+02-26 19:36:51 [debug] 本账号数据/缓存目录： C:\Users\20576\Documents\Tencent Files\NapCat\data
+02-26 19:36:51 [debug] [Core] [Config] 配置文件C:\Users\20576\NapCat\NapCat.44498.Shell\versions\9.9.26-44498\resources\app\napcat\config\napcat_3666747604.json加载 {"fileLog":true,"consoleLog":true,"fileLogLevel":"debug","consoleLogLevel":"info","packetBackend":"auto","packetServer":"","o3HookMode":1,"bypass":{"hook":false,"window":false,"module":false,"process":false,"container":false,"js":false}}
+02-26 19:36:51 [info] [Core] [Packet] 使用 NativePacketClient 作为后端
+02-26 19:36:52 [info] [AdapterManager] 开始初始化协议适配器...
+02-26 19:36:52 [debug] [Core] [Config] 配置文件C:\Users\20576\NapCat\NapCat.44498.Shell\versions\9.9.26-44498\resources\app\napcat\config\onebot11_3666747604.json加载 {"network":{"httpServers":[{"enable":true,"name":"HttpServer","host":"127.0.0.1","port":3000,"enableCors":true,"enableWebsocket":false,"messagePostFormat":"array","token":"fb0ff3c363e9a8b1e467ee121c69b146","debug":false}],"httpSseServers":[],"httpClients":[],"websocketServers":[],"websocketClients":[],"plugins":[]},"musicSignUrl":"","enableLocalFile2Url":false,"parseMultMsg":false,"imageDownloadProxy":""}
+02-26 19:36:52 [info] [Notice] [OneBot11] [network] 配置加载
+HTTP服务: 127.0.0.1:3000, : 已启动
+
+02-26 19:36:52 [info] [Plugins] 插件目录存在，开始加载插件
+02-26 19:36:52 [info] [PluginManager] Opening plugin manager...
+02-26 19:36:52 [info] [OneBot] [HTTP Server Adapter] Start On 127.0.0.1:3000
+02-26 19:36:52 [info] 小夏 | [PluginManager] Scanned 2 plugins
+02-26 19:36:52 [info] 小夏 | [Plugin: napcat-plugin-builtin] NapCat 内置插件已初始化
+02-26 19:36:52 [info] 小夏 | [Plugin: napcat-plugin-builtin] WebUI 路由已注册:
+02-26 19:36:52 [info] 小夏 | [Plugin: napcat-plugin-builtin]   - API 路由(需认证): /api/Plugin/ext/napcat-plugin-builtin/
+02-26 19:36:52 [info] 小夏 | [Plugin: napcat-plugin-builtin]   - API 路由(无认证): /plugin/napcat-plugin-builtin/api/
+02-26 19:36:52 [info] 小夏 | [Plugin: napcat-plugin-builtin]   - 扩展页面: /plugin/napcat-plugin-builtin/page/dashboard
+02-26 19:36:52 [info] 小夏 | [Plugin: napcat-plugin-builtin]   - 静态资源: /plugin/napcat-plugin-builtin/files/static/
+02-26 19:36:52 [info] 小夏 | [Plugin: napcat-plugin-builtin]   - 内存资源: /plugin/napcat-plugin-builtin/mem/dynamic/
+02-26 19:36:52 [info] 小夏 | [PluginManager] Initialized plugin: napcat-plugin-builtin v1.0.0
+02-26 19:36:52 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] QQ Channel 插件初始化中...
+02-26 19:36:52 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] 已加载保存的配置
+02-26 19:36:52 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] 设备身份已就绪: 49b79032... (C:\Users\20576\NapCat\NapCat.44498.Shell\versions\9.9.26-44498\resources\app\napcat\plugins\napcat-plugin-openclaw\.openclaw-device.json)
+02-26 19:36:52 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] WS 已连接，等待 challenge...
+02-26 19:36:52 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] 收到 challenge, nonce=23ca6102...
+02-26 19:36:52 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] 已发送 connect 请求
+02-26 19:36:52 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] Gateway 认证成功
+02-26 19:36:52 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] Gateway 连接就绪
+02-26 19:36:52 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] 网关: ws://127.0.0.1:18789
+02-26 19:36:52 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] 模式: 私聊全透传 + 群聊@触发 + 命令透传
+02-26 19:36:52 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] QQ Channel 插件初始化完成
+02-26 19:36:52 [info] 小夏 | [PluginManager] Initialized plugin: napcat-plugin-openclaw v1.4.0
+02-26 19:36:52 [info] 小夏 | [PluginManager] Loaded 2 plugins
+02-26 19:36:52 [info] 小夏 | [PluginManager] Plugin manager opened with 2 plugins loaded
+02-26 19:36:52 [info] 小夏 | [AdapterManager] OneBot11 适配器初始化完成
+02-26 19:36:52 [debug] 小夏 | [Core] [Config] 配置文件C:\Users\20576\NapCat\NapCat.44498.Shell\versions\9.9.26-44498\resources\app\napcat\config\napcat_protocol_3666747604.json加载 {"enable":false,"network":{"httpServers":[],"websocketServers":[],"websocketClients":[]}}
+02-26 19:36:52 [info] 小夏 | [AdapterManager] NapCat Protocol 适配器未启用，跳过初始化
+02-26 19:36:52 [info] 小夏 | [AdapterManager] 协议适配器初始化完成，已加载 2 个适配器
+02-26 19:37:29 [info] 小夏 | 接收 <- 私聊 (2057663805) /new
+02-26 19:37:29 [debug] 小夏 | 收到新消息 RawMessage {"msgId":"7611136655132091489","msgRandom":"1223268426","msgSeq":"2271","cntSeq":"0","chatType":1,"msgType":2,"subMsgType":1,"sendType":0,"senderUid":"u_-6R7Cz_Vr3CSZ2feEsxDyA","peerUid":"u_-6R7Cz_Vr3CSZ2feEsxDyA","channelId":"","guildId":"","guildCode":"0","fromUid":"0","fromAppid":"0","msgTime":"1772105846","msgMeta":{},"sendStatus":2,"sendRemarkName":"","sendMemberName":"","sendNickName":"","guildName":"","channelName":"","elements":[{"elementType":1,"elementId":"7611136655132091488","elementGroupId":0,"extBufForUI":{},"textElement":{"content":"/new","atType":0,"atUid":"0","atTinyId":"0","atNtUid":"","subElementType":0,"atChannelId":"0","linkInfo":null,"atRoleId":"0","atRoleColor":0,"atRoleName":"","needNotify":0},"faceElement":null,"marketFaceElement":null,"replyElement":null,"picElement":null,"pttElement":null,"videoElement":null,"grayTipElement":null,"arkElement":null,"fileElement":null,"liveGiftElement":null,"markdownElement":null,"structLongMsgElement":null,"multiForwardMsgElement":null,"giphyElement":null,"walletElement":null,"inlineKeyboardElement":null,"textGiftElement":null,"calendarElement":null,"yoloGameResultElement":null,"avRecordElement":null,"structMsgElement":null,"faceBubbleElement":null,"shareLocationElement":null,"tofuRecordElement":null,"taskTopMsgElement":null,"recommendedMsgElement":null,"actionBarElement":null,"prologueMsgElement":null,"forwardMsgElement":null}],"auxiliaryElements":[],"records":[],"emojiLikesList":[],"commentCnt":"0","directMsgFlag":0,"directMsgMembers":[],"peerName":"","freqLimitInfo":null,"editable":false,"avatarMeta":"","avatarPendant":"","feedId":"","roleId":"0","timeStamp":"0","clientIdentityInfo":null,"isImportMsg":false,"atType":0,"roleType":0,"fromChannelRoleInfo":{"roleId":"0","name":"","color":0},"fromGuildRoleInfo":{"roleId":"0","name":"","color":0},"levelRoleInfo":{"roleId":"0","name":"","color":0},"recallTime":"0","isOnlineMsg":true,"generalFlags":{},"clientSeq":"54748","fileGroupSize":null,"foldingInfo":null,"multiTransInfo":null,"senderUin":"2057663805","peerUin":"2057663805","msgAttrs":{},"anonymousExtInfo":null,"nameType":0,"avatarFlag":0,"extInfoForUI":null,"personalMedal":null,"categoryManage":0,"msgEventInfo":null,"sourceType":1,"id":388792178}
+02-26 19:37:29 [debug] 小夏 | 转化为 OB11Message {"stringMsg":{"self_id":3666747604,"user_id":2057663805,"time":1772105846,"message_id":388792178,"message_seq":388792178,"real_id":388792178,"real_seq":"2271","message_type":"private","sender":{"user_id":2057663805,"nickname":"⁢","card":""},"raw_message":"/new","font":14,"sub_type":"friend","message":"/new","message_format":"string","post_type":"message"},"arrayMsg":{"self_id":3666747604,"user_id":2057663805,"time":1772105846,"message_id":388792178,"message_seq":388792178,"real_id":388792178,"real_seq":"2271","message_type":"private","sender":{"user_id":2057663805,"nickname":"⁢","card":""},"raw_message":"/new","font":14,"sub_type":"friend","message":[{"type":"text","data":{"text":"/new"}}],"message_format":"array","post_type":"message"}}
+02-26 19:37:29 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] Bot QQ: 3666747604
+02-26 19:37:29 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] 私聊 ⁢(2057663805): /new
+02-26 19:37:29 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] chat.send 已接受: runId=6fd60c06-e4a6-44b5-980f-a8d9423b4a93
+02-26 19:37:43 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] chat event: state=delta session=agent:main:qq-2057663805 run=6fd60c06
+02-26 19:37:44 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] chat event: state=delta session=agent:main:qq-2057663805 run=6fd60c06
+02-26 19:37:44 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] chat event: state=final session=agent:main:qq-2057663805 run=6fd60c06
+02-26 19:37:44 [info] 小夏 | 发送 -> 私聊 (2057663805) Hey 寇总～ 👋 小夏上线啦！🐱💕 今天想让我陪你做什么呀？
+02-26 19:37:44 [debug] 小夏 | 收到新消息 RawMessage {"msgId":"7611136714616512302","msgRandom":"1136731562","msgSeq":"2272","cntSeq":"0","chatType":1,"msgType":2,"subMsgType":1,"sendType":1,"senderUid":"u_nQ_CmVFZrstocoN9lS-zXA","peerUid":"u_-6R7Cz_Vr3CSZ2feEsxDyA","channelId":"","guildId":"7611136714616512301","guildCode":"0","fromUid":"0","fromAppid":"0","msgTime":"1772105861","msgMeta":{},"sendStatus":2,"sendRemarkName":"","sendMemberName":"","sendNickName":"小夏","guildName":"","channelName":"","elements":[{"elementType":1,"elementId":"7611136714616512303","elementGroupId":0,"extBufForUI":{},"textElement":{"content":"Hey 寇总～ 👋 小夏上线啦！🐱💕 今天想让我陪你做什么呀？","atType":0,"atUid":"0","atTinyId":"0","atNtUid":"","subElementType":0,"atChannelId":"0","linkInfo":null,"atRoleId":"0","atRoleColor":0,"atRoleName":"","needNotify":0},"faceElement":null,"marketFaceElement":null,"replyElement":null,"picElement":null,"pttElement":null,"videoElement":null,"grayTipElement":null,"arkElement":null,"fileElement":null,"liveGiftElement":null,"markdownElement":null,"structLongMsgElement":null,"multiForwardMsgElement":null,"giphyElement":null,"walletElement":null,"inlineKeyboardElement":null,"textGiftElement":null,"calendarElement":null,"yoloGameResultElement":null,"avRecordElement":null,"structMsgElement":null,"faceBubbleElement":null,"shareLocationElement":null,"tofuRecordElement":null,"taskTopMsgElement":null,"recommendedMsgElement":null,"actionBarElement":null,"prologueMsgElement":null,"forwardMsgElement":null}],"auxiliaryElements":[],"records":[],"emojiLikesList":[],"commentCnt":"0","directMsgFlag":0,"directMsgMembers":[],"peerName":"","freqLimitInfo":null,"editable":true,"avatarMeta":"","avatarPendant":"","feedId":"","roleId":"0","timeStamp":"0","clientIdentityInfo":null,"isImportMsg":false,"atType":0,"roleType":0,"fromChannelRoleInfo":{"roleId":"0","name":"","color":0},"fromGuildRoleInfo":{"roleId":"0","name":"","color":0},"levelRoleInfo":{"roleId":"0","name":"","color":0},"recallTime":"0","isOnlineMsg":false,"generalFlags":{},"clientSeq":"41398","fileGroupSize":null,"foldingInfo":null,"multiTransInfo":null,"senderUin":"3666747604","peerUin":"2057663805","msgAttrs":{},"anonymousExtInfo":null,"nameType":0,"avatarFlag":0,"extInfoForUI":null,"personalMedal":null,"categoryManage":0,"msgEventInfo":null,"sourceType":0,"id":225748939}
+02-26 19:37:44 [debug] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] 发送私聊消息成功 (尝试 1/3)
+02-26 19:37:44 [debug] 小夏 | 转化为 OB11Message {"stringMsg":{"self_id":3666747604,"user_id":3666747604,"time":1772105861,"message_id":225748939,"message_seq":225748939,"real_id":225748939,"real_seq":"2272","message_type":"private","sender":{"user_id":3666747604,"nickname":"小夏","card":""},"raw_message":"Hey 寇总～ 👋 小夏上线啦！🐱💕 今天想让我陪你做什么呀？","font":14,"sub_type":"friend","message":"Hey 寇总～ 👋 小夏上线啦！🐱💕 今天想让我陪你做什么呀？","message_format":"string","post_type":"message_sent","message_sent_type":"self"},"arrayMsg":{"self_id":3666747604,"user_id":3666747604,"time":1772105861,"message_id":225748939,"message_seq":225748939,"real_id":225748939,"real_seq":"2272","message_type":"private","sender":{"user_id":3666747604,"nickname":"小夏","card":""},"raw_message":"Hey 寇总～ 👋 小夏上线啦！🐱💕 今天想让我陪你做什么呀？","font":14,"sub_type":"friend","message":[{"type":"text","data":{"text":"Hey 寇总～ 👋 小夏上线啦！🐱💕 今天想让我陪你做什么呀？"}}],"message_format":"array","post_type":"message_sent","message_sent_type":"self"}}
+02-26 19:39:17 [info] 小夏 | [Notice] [输入状态] 2057663805 

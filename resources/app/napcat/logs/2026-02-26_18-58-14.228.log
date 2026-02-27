@@ -1,0 +1,78 @@
+02-26 18:58:14 [info] [PacketHandler] 加载成功
+02-26 18:58:14 [info] [Napi2NativeLoader] 加载成功
+02-26 18:58:14 [info] [FFmpeg] 检查 Native Addon 可用性...
+02-26 18:58:14 [info] [FFmpeg] ✓ 使用 Native Addon 适配器
+02-26 18:58:14 [info] [PacketHandler] 初始化成功
+02-26 18:58:14 [info] [NapCat] [Core] NapCat.Core Version: 4.17.25
+02-26 18:58:14 [info] [NapCat] [WebUi] WebUi Token: 416fe00055a1
+02-26 18:58:14 [info] [NapCat] [WebUi] WebUi User Panel Url: http://127.0.0.1:6099/webui?token=416fe00055a1
+02-26 18:58:14 [info] [NapCat] [WebUi] WebUi User Panel Url: http://[::]:6099/webui?token=416fe00055a1
+02-26 18:58:14 [info] 等待网络连接...
+02-26 18:58:14 [info] 网络已连接
+02-26 18:58:14 [error] 快速登录失败，未找到该 QQ 历史登录记录，将尝试密码回退登录
+02-26 18:58:14 [info] QQ -q 未配置回退密码环境变量，建议优先使用 ACCOUNT + NAPCAT_QUICK_PASSWORD（NAPCAT_QUICK_PASSWORD_MD5 作为备用），将使用二维码登录方式
+02-26 18:58:14 [warn] 请扫描下面的二维码，然后在手Q上授权登录：
+02-26 18:58:14 [warn] 
+
+▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
+█ ▄▄▄▄▄ █▀ █▀▀▀ ▀▀▄ █▄ ▀▄██ ▄▄▄▄▄ █
+█ █   █ █▀ ▄ █▀█ ▀██▄  ▀▄██ █   █ █
+█ █▄▄▄█ █▀█ █▄█▄▀▀▄▀▄█▀█▄▄█ █▄▄▄█ █
+█▄▄▄▄▄▄▄█▄█▄█ █▄▀ █▄▀▄▀▄█ █▄▄▄▄▄▄▄█
+█▄▄   █▄   ▄█▄▄▀█▄██▀▀▄▄ █▄▀▄█▄▀ ▀█
+█ ▄▀▀▀ ▄▄  ▀ ▄██▄▀█▀▀▀▀ ▀█▀▀▄ ▄▀▄██
+█ ▄▄█▀ ▄▀▀ ▀▄▀▄▀▄▀▄▄▀▀▀▀██▄▀ ▄▄█▀▀█
+██ ▄██▄▄▄ ▀▄█▀██▄▀█▄▀▀▀ █▄  ▀██▀▄██
+█▀▀▄ ▀▄▄▄█▀██▄▄▀▄█▄▀▄▀ ▄▀▄▄▀█▄▀█ ▀█
+█▀▀▀▄█▀▄▄██▀ ▄██ ▀▄▀█▀▀▄██ ▄▀█▄▀▄██
+█ █▀▀▀▀▄▀▀  ▄▀▄▀▄▀█▀▀▀▀  ▀█▀█▄▀█ ▀█
+█ █▀▀██▄ ▄▀▀█▀█▀▄█▄█▀▄▀ ▀▀  ▄  ▀▄██
+█▄█▄███▄▄▀███▄▄▀▄ ██▀ ▄▄▄ ▄▄▄  ▀█ █
+█ ▄▄▄▄▄ █▄▀  ▄▄▄▄▄▄▀▀▀ █  █▄█ ▀ ▄██
+█ █   █ █ █▄▄ ▄▀ ▀▄▄▄▀▄▄▀▄ ▄  ▄█▄██
+█ █▄▄▄█ █ ▄▀█▄██▄▄█▄█▄▀  █▄▄ ▀▀ ▄██
+█▄▄▄▄▄▄▄█▄▄███▄█▄█▄█▄▄▄▄█▄██▄▄▄█▄██
+
+二维码解码URL: https://txz.qq.com/p?k=dWy7dHO7FwHOYNsdNfb6IYT1fGV1cCrd&f=1600001604
+如果控制台二维码无法扫码，可以复制解码url到二维码生成网站生成二维码再扫码，也可以打开下方的二维码路径图片进行扫码。
+02-26 18:58:14 [warn] 二维码已保存到 C:\Users\20576\NapCat\NapCat.44498.Shell\versions\9.9.26-44498\resources\app\napcat\cache\qrcode.png
+02-26 18:58:19 [info] 正在快速登录  3666747604
+02-26 18:58:20 [debug] 本账号数据/缓存目录： C:\Users\20576\Documents\Tencent Files\NapCat\data
+02-26 18:58:20 [debug] [Core] [Config] 配置文件C:\Users\20576\NapCat\NapCat.44498.Shell\versions\9.9.26-44498\resources\app\napcat\config\napcat_3666747604.json加载 {"fileLog":true,"consoleLog":true,"fileLogLevel":"debug","consoleLogLevel":"info","packetBackend":"auto","packetServer":"","o3HookMode":1,"bypass":{"hook":false,"window":false,"module":false,"process":false,"container":false,"js":false}}
+02-26 18:58:20 [info] [Core] [Packet] 使用 NativePacketClient 作为后端
+02-26 18:58:20 [info] [AdapterManager] 开始初始化协议适配器...
+02-26 18:58:20 [debug] [Core] [Config] 配置文件C:\Users\20576\NapCat\NapCat.44498.Shell\versions\9.9.26-44498\resources\app\napcat\config\onebot11_3666747604.json加载 {"network":{"httpServers":[{"enable":true,"name":"HttpServer","host":"127.0.0.1","port":3000,"enableCors":true,"enableWebsocket":false,"messagePostFormat":"array","token":"fb0ff3c363e9a8b1e467ee121c69b146","debug":false}],"httpSseServers":[],"httpClients":[],"websocketServers":[],"websocketClients":[],"plugins":[]},"musicSignUrl":"","enableLocalFile2Url":false,"parseMultMsg":false,"imageDownloadProxy":""}
+02-26 18:58:20 [info] [Notice] [OneBot11] [network] 配置加载
+HTTP服务: 127.0.0.1:3000, : 已启动
+
+02-26 18:58:20 [info] [Plugins] 插件目录存在，开始加载插件
+02-26 18:58:20 [info] [PluginManager] Opening plugin manager...
+02-26 18:58:20 [info] [OneBot] [HTTP Server Adapter] Start On 127.0.0.1:3000
+02-26 18:58:20 [info] 小夏 | [PluginManager] Scanned 2 plugins
+02-26 18:58:20 [info] 小夏 | [Plugin: napcat-plugin-builtin] NapCat 内置插件已初始化
+02-26 18:58:20 [info] 小夏 | [Plugin: napcat-plugin-builtin] WebUI 路由已注册:
+02-26 18:58:20 [info] 小夏 | [Plugin: napcat-plugin-builtin]   - API 路由(需认证): /api/Plugin/ext/napcat-plugin-builtin/
+02-26 18:58:20 [info] 小夏 | [Plugin: napcat-plugin-builtin]   - API 路由(无认证): /plugin/napcat-plugin-builtin/api/
+02-26 18:58:20 [info] 小夏 | [Plugin: napcat-plugin-builtin]   - 扩展页面: /plugin/napcat-plugin-builtin/page/dashboard
+02-26 18:58:20 [info] 小夏 | [Plugin: napcat-plugin-builtin]   - 静态资源: /plugin/napcat-plugin-builtin/files/static/
+02-26 18:58:20 [info] 小夏 | [Plugin: napcat-plugin-builtin]   - 内存资源: /plugin/napcat-plugin-builtin/mem/dynamic/
+02-26 18:58:20 [info] 小夏 | [PluginManager] Initialized plugin: napcat-plugin-builtin v1.0.0
+02-26 18:58:20 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] QQ Channel 插件初始化中...
+02-26 18:58:20 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] 已加载保存的配置
+02-26 18:58:20 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] 设备身份已就绪: 49b79032... (C:\Users\20576\NapCat\NapCat.44498.Shell\versions\9.9.26-44498\resources\app\napcat\plugins\napcat-plugin-openclaw\.openclaw-device.json)
+02-26 18:58:20 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] WS 已连接，等待 challenge...
+02-26 18:58:20 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] 收到 challenge, nonce=15ffadea...
+02-26 18:58:20 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] 已发送 connect 请求
+02-26 18:58:20 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] Gateway 认证成功
+02-26 18:58:20 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] Gateway 连接就绪
+02-26 18:58:20 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] 网关: ws://127.0.0.1:18789
+02-26 18:58:20 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] 模式: 私聊全透传 + 群聊@触发 + 命令透传
+02-26 18:58:20 [info] 小夏 | [Plugin: napcat-plugin-openclaw] [OpenClaw] QQ Channel 插件初始化完成
+02-26 18:58:20 [info] 小夏 | [PluginManager] Initialized plugin: napcat-plugin-openclaw v1.4.0
+02-26 18:58:20 [info] 小夏 | [PluginManager] Loaded 2 plugins
+02-26 18:58:20 [info] 小夏 | [PluginManager] Plugin manager opened with 2 plugins loaded
+02-26 18:58:20 [info] 小夏 | [AdapterManager] OneBot11 适配器初始化完成
+02-26 18:58:20 [debug] 小夏 | [Core] [Config] 配置文件C:\Users\20576\NapCat\NapCat.44498.Shell\versions\9.9.26-44498\resources\app\napcat\config\napcat_protocol_3666747604.json加载 {"enable":false,"network":{"httpServers":[],"websocketServers":[],"websocketClients":[]}}
+02-26 18:58:20 [info] 小夏 | [AdapterManager] NapCat Protocol 适配器未启用，跳过初始化
+02-26 18:58:20 [info] 小夏 | [AdapterManager] 协议适配器初始化完成，已加载 2 个适配器
+02-26 19:00:28 [info] 小夏 | [Notice] [输入状态] 2057663805 

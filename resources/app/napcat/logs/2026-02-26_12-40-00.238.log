@@ -1,0 +1,5 @@
+02-26 12:40:00 [info] [StdOut] 已重定向到命名管道: \\.\pipe\NapCat_39280
+02-26 16:31:57 [info] 命名管道连接已关闭
+02-26 16:31:57 [info] 命名管道连接已关闭
+02-26 16:31:57 [error] [NapCat] [UtilityProcess] Worker进程退出，退出码: 18446744073709552000
+02-26 16:31:57 [warn] [NapCat] [UtilityProcess] Worker进程意外退出 (1/3)，正在尝试重新拉起...

@@ -1,0 +1,13 @@
+02-24 18:59:12 [info] [PacketHandler] 加载成功
+02-24 18:59:12 [info] [Napi2NativeLoader] 加载成功
+02-24 18:59:12 [info] [FFmpeg] 检查 Native Addon 可用性...
+02-24 18:59:12 [info] [FFmpeg] ✓ 使用 Native Addon 适配器
+02-24 18:59:12 [info] [PacketHandler] 初始化成功
+02-24 18:59:12 [info] [NapCat] [Core] NapCat.Core Version: 4.17.25
+02-24 18:59:12 [info] [NapCat] [WebUi] WebUi Token: 416fe00055a1
+02-24 18:59:12 [info] [NapCat] [WebUi] WebUi User Panel Url: http://127.0.0.1:6100/webui?token=416fe00055a1
+02-24 18:59:12 [info] [NapCat] [WebUi] WebUi User Panel Url: http://[::]:6100/webui?token=416fe00055a1
+02-24 18:59:12 [info] 等待网络连接...
+02-24 18:59:12 [info] 网络已连接
+02-24 18:59:12 [info] 正在快速登录  3666747604
+02-24 18:59:12 [error] 当前账号(3666747604)已登录,无法重复登录
